@@ -1,4 +1,4 @@
-This will guide you through setting up your environment to be able to build, run, and debug cordova applications to your own android device.
+This guide is still being writting, but when completed will guide you through setting up your environment to be able to build, run, and debug cordova applications to your own android device.
 
 ## Required Installations
 
