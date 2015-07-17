@@ -1,4 +1,4 @@
-This guide is  but when will guide you through setting up your environment to be able to build, run, and debug cordova/crosswalk applications to your own android device. It assumes you're running windows 8, so I apologize in advance to anyone not doing that. You can update this wiki with anywhere that you had to deviate from Win8 specific directions if necessary.
+This will guide you through setting up your environment to be able to build, run, and debug cordova/crosswalk applications to your own android device. It assumes you're running windows 8, so I apologize in advance to anyone not doing that. You can update this wiki anywhere that you had to deviate from Win8 specific directions if necessary.
 
 ## Required Installations
 
